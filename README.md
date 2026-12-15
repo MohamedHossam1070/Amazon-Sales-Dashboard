@@ -32,8 +32,5 @@ An interactive Power BI dashboard built on the Amazon Sale Report dataset (Amazo
 Power BI Desktop · Power Query · DAX
 
 ## Data source
-Kaggle — Amazon Sale Report
+Kaggle — Amazon Sales - india
 
-وده الوصف (Description) — انسخه في خانة About:
-
-Interactive Power BI dashboard on Amazon.in orders (Apr–Jun 2022): cleaned 128,976 rows in Power Query, built 5 DAX measures and 4 visuals with a custom dark theme.
